@@ -19,8 +19,8 @@ Our data will be gathered programmatically and manually. Using the open internet
 
 School | Year | Grade Level | Competition | Placing | Category | Project Title | Project Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-:|--
-Park City High School | 2014 | 9th | Annual STEM Science Fair | 3rd | Science - Chemistry | Does Temperature or Concentration Affect pH? | In this experiment, we will discover whether factors such as temperature and concentration affect the pH of a solution. We will be testing one acidic solution (pure lemon juice) and one basic solution (milk)  
-Malta High | 2017 | 8th | Annual Science Fair | 8th | Science - Physics | Force and the Fulcrum | The purpose of this experiment is to learn whether the amount of force needed to lift an object on one end of a lever changes as you apply that force closer to or further away from the fulcrum at the center of the lever 
+Park City High School | 2014 | 9th | Annual STEM Science Fair | 3rd | Science - Chemistry | Does Temperature or Concentration Affect pH? | In this experiment, we will discover whether factors such as temperature and concentration affect the pH of a solution  
+Malta High | 2017 | 8th | Annual Science Fair | 8th | Science - Physics | Force and the Fulcrum | To find out how much force is needed to move a lever at different distances from the fulcrum  
  
 <br><br> 
 
