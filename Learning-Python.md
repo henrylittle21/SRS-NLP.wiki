@@ -13,6 +13,7 @@ TASK: Choose an environment! There are a few different options. Take some time t
   - [Jupyter Notebook](https://jupyter.org/)  
 - IDEs - Python Specific
   - [PyCharm](https://www.jetbrains.com/pycharm/) -- this is what I use and prefer! With your student email address you can get professional download for free (which includes the ability to create and edit Jupyter notebooks)!  
+    - [Student Education Pack](https://www.jetbrains.com/student/) -- Free license!   
   - [Spyder](https://realpython.com/python-ides-code-editors-guide/#spyder)  
 - IDEs - general  
   - [Atom](https://realpython.com/python-ides-code-editors-guide/#atom)  
