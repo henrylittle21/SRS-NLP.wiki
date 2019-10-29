@@ -15,7 +15,7 @@ This page describes the data we used for our project as well as documents the st
 
 ## Data Collection  
 **What Kind of Data are we Collecting?**  
-Our data will be gathered programmatically and manually. Using the open internet as our source, we gathered as much science fair information as we could. We categorized our data utilizing a number of features, which are shown in the table below, along with two fictitious examples (example 1 from [here](https://www.education.com/science-fair/article/temperature-concentration-ph/); example 2 from [here](https://www.education.com/science-fair/article/force-and-the-fulcrum/)):  
+Our data will be gathered programmatically and manually. Using the open internet as our source, we gathered as much science fair information as we could. We categorized our data utilizing a number of features, which are shown in the table below, along with with two fictitious examples (example 1 from [here](https://www.education.com/science-fair/article/temperature-concentration-ph/); example 2 from [here](https://www.education.com/science-fair/article/force-and-the-fulcrum/)):  
 
 School | Year | Grade Level | Competition | Placing | Category | Project Title | Project Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-:|--
@@ -25,7 +25,7 @@ Malta High | 2017 | 8th | Annual Science Fair | 8th | Science - Physics | Force 
 <br><br> 
 
 **How we are Collecting Data?**  
-We will use a mixed methods approach to data collection that includes manual data collection and programmatic data collection.  
+We will use a mixed-methods approach to data collection that includes manual data collection and programmatic data collection.  
 - <u>Manual Collection</u>: consists of going through each website and copying and pasting relevant information from the website into our Google Sheet. 
 - <u>Programmatic Collection</u>: consists of writing a script that takes a link to a website as input and outputs sections of relevant text. The script we will use for our project leverages Python 3.8 including the [Beautiful soup](https://pypi.org/project/beautifulsoup4/) and [Pandas](https://pandas.pydata.org/) libraries.
  
@@ -149,4 +149,3 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 ***  
 
 <br>  
-
