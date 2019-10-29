@@ -1,4 +1,4 @@
-# Research Proposal
+# Research Proposal 📄
 ### Abstract
 ### Introduction
 ### Literature Review (Background) Justification, why this project
