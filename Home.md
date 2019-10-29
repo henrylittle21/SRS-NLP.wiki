@@ -2,7 +2,8 @@ Welcome to the SRS-NLP wiki!
 # Project Outline
 
 ### Collaborators 
-Jack Stolt, Henry Little, Luke Johnson, Tiffany Callahan
+**Team:** Jack Stolt, Henry Little, Luke Johnson  
+**Mentor:** [Tiffany Callahan](http://tiffanycallahan.com/)  
 
 ### Objective
 Create a machine learning model that will produce a science fair project idea (or title).
