@@ -30,7 +30,7 @@ TASK: Learn Python! There are a ton of great resources that one can use when get
 - [x] Start learning Python!  
   - [Introduction to Python](https://www.udemy.com/course/pythonforbeginnersintro/?LSNPUBID=JVFxdTr9V80&ranEAID=JVFxdTr9V80&ranMID=39197&ranSiteID=JVFxdTr9V80-y4ZnoSGFQro6OJjtfj85Ew)  
   - [Python for Absolute Beginners](https://click.linksynergy.com/fs-bin/click?id=JVFxdTr9V80&subid=0&offerid=562016.1&type=10&tmpid=14538&RD_PARM1=https%3A%2F%2Fwww.udemy.com%2Fpython-for-absolute-beginners-u%2F)   
-  - [Programming with Python: Hands-On Introduction for Beginners](https://click.linksynergy.com/fs-bin/click?id=JVFxdTr9V80&subid=0&offerid=562016.1&type=10&tmpid=14538&RD_PARM1=https%3A%2F%2Fwww.udemy.com%2Fpython-programming-beginners%2F) 
+  - [Programming with Python: Hands-On Introduction for Beginners](https://click.linksynergy.com/fs-bin/click?id=JVFxdTr9V80&subid=0&offerid=562016.1&type=10&tmpid=14538&RD_PARM1=https%3A%2F%2Fwww.udemy.com%2Fpython-programming-beginners%2F)  
 
 <br>  
 
