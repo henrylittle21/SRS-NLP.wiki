@@ -1,8 +1,10 @@
 ## Learning Python  
 
-Below is a list of tasks that we used to get up to speed on coding with Python. 
+Below is a list of tasks that we used to get up to speed on coding with Python. This page details the steps we took to [get started](#getting-started) with learning Python, which included downloading an IDE and learning more about programmable notebooks. It also includes a list of [useful resource](#resources) that we compiled over the course of the project.  
 
 ***  
+
+## Getting Started  
 
 ### Step 1: Coding Environment  
 TASK: Choose an environment! There are a few different options. Take some time to review the links below and see what you like. For working together, I highly recommend using PyCharm and getting comfortable with Jupyter Notebooks.  
@@ -43,3 +45,11 @@ TASK: Apply what you learned in Step 3 to specific problems within the NLP domai
  - [ ] [Gentle Introduction to Language Models](https://machinelearningmastery.com/statistical-language-modeling-and-neural-language-models/)
  - [ ] [Introduction to Natural Language Processing: Part 1](https://medium.com/analytics-vidhya/introduction-to-natural-language-processing-part-1-777f972cc7b3)
  - [ ] [Learning NLP Language Models with Real Data](https://towardsdatascience.com/learning-nlp-language-models-with-real-data-cdff04c51c25)     
+
+<br>  
+
+***  
+***  
+
+## Resources 
+- 🐍[Here](https://static.realpython.com/python-cheat-sheet.pdf?__s=spkfg5559c9wdkhcifhw) is a great cheat sheet for Python 3 from [Real Python](https://realpython.com/python-cheat-sheet/).   
