@@ -1,4 +1,4 @@
-# Project Data
+# Project Data 🖥📝
 
 ***  
 This page describes the data we used for our project as well as documents the steps that were taken to identify and obtain the data. See the [Data Collection](#data-collection) section for details on how data was collected. See the [Data Sources](#data-sources) section to obtain more information on each of the data sources we selected for our project. 
