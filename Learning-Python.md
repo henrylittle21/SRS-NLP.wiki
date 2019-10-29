@@ -1,4 +1,4 @@
-## Learning Python  
+## Learning Python 🐍  
 
 Below is a list of tasks that we used to get up to speed on coding with Python. This page details the steps we took to [get started](#getting-started) with learning Python, which included downloading an IDE and learning more about programmable notebooks. It also includes a list of [useful resource](#resources) that we compiled over the course of the project.  
 
