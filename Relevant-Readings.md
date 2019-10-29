@@ -1,12 +1,38 @@
 # Relevant Readings📚
 
-### 1. Language Models are Unsupervised Multitask Learners [here](https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
-           Citation: Alec Radford & Jeffrey Wu, 2019 
+### 1. Language Models are Unsupervised Multitask Learners
 
-### 2. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding  [here](https://arxiv.org/abs/1810.04805)
-           Citation: Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova, 2019
+**Link:** [Access PDF](https://www.techbooky.com/wp-content/uploads/2019/02/Better-Language-Models-and-Their-Implications.pdf)
 
-### 3. 
-           Citation: 
-### 4. 
-           Citation: 
+```
+Radford A, Wu J, Child R, Luan D, Amodei D, Sutskever I.
+Language models are unsupervised multitask learners.
+OpenAI Blog. 2019 Feb;1(8).
+```
+
+### 2. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+**Link:** [Access PDF](https://arxiv.org/pdf/1810.04805.pdf)
+
+```
+Devlin J, Chang MW, Lee K, Toutanova K.
+Bert: Pre-training of deep bidirectional transformers for language understanding.
+arXiv preprint arXiv:1810.04805. 2018 Oct 11.
+```
+
+### 3. Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context  
+**Link:** [Access PDF](https://arxiv.org/pdf/1805.04623.pdf)
+
+```
+Khandelwal U, He H, Qi P, Jurafsky D.
+Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context.
+arXiv preprint arXiv:1805.04623. 2018 May 12.
+```
+
+### 4. A Review on Deep Learning for Recommender Systems: Challenges and Remedies
+**Link:** [Access PDF](https://link.springer.com/content/pdf/10.1007%2Fs10462-018-9654-y.pdf)
+
+```
+Batmaz Z, Yurekli A, Bilge A, Kaleli C.
+A Review on Deep Learning for Recommender Systems: Challenges and Remedies.
+Artificial Intelligence Review. 2019 Jun 1;52(1):1-37.
+```
