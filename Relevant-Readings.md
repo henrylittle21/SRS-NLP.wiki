@@ -1,4 +1,4 @@
-# Relevant Readings
+# Relevant Readings📚
 
 ### 1. Language Models are Unsupervised Multitask Learners [here](https://d4mucfpksywv.cloudfront.net/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
            Citation: Alec Radford & Jeffrey Wu, 2019 
