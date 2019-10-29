@@ -1,5 +1,4 @@
-Welcome to the SRS-NLP wiki!
-# Project Outline
+# Project Outline 🏠
 
 ### Collaborators 
 **Team:** Jack Stolt, Henry Little, Luke Johnson  
