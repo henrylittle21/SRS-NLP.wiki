@@ -5,7 +5,7 @@ This page describes the data we used for our project as well as documents the st
 
 📢Stay tuned for updates, this page will be updated as progress is made on our project!
 
-Input Data in the [Data Sheet](https://docs.google.com/spreadsheets/d/1Qh5KrIU88KgZJlD5OZ1mGgazQdSgSmTuvRTVu2M-NUw/edit?usp=sharing)
+[Data Sheet](https://docs.google.com/spreadsheets/d/1Qh5KrIU88KgZJlD5OZ1mGgazQdSgSmTuvRTVu2M-NUw/edit?usp=sharing)
 
 ## Overview  
 * [Data Collection](#data-collection)  
