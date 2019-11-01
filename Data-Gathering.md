@@ -47,7 +47,7 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 **Link:** https://www.education.com/science-fair/     
 
 **Description:** Website provides 1,594 short text descriptions of science fair projects that are organized by subject (e.g. foreign language, social studies, and science) and grade level (e.g. kindergarten, 5th grade). For each project, the following information is provided:  
-- [ ] Project description including grade level, type, and subject     
+- [] Project description including grade level, type, and subject     
 - [x] Resources needed to complete the project  
 - [x] Detailed instructions to complete project  
 - [x] Keywords related to the project topic  
