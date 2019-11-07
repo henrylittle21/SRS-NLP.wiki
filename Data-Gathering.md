@@ -63,10 +63,11 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 
 <br>  
  
-### Source 2:  
-**Link:**    
+### Source 2: Science Fair Project Ideas from ThoughtCo.com
+**Link:** https://www.thoughtco.com/3rd-grade-science-fair-projects-609025
 
-**Description:**     
+**Description:** This website has no specific data on science fairs. It does have lots of science fair ideas, some which have been tried and some which are fresh, sorted by grade level all the way from first to twelfth grade. Data on this site is much less detailed only with the idea and grade.
+- [x] Project description including grade level and scientific idea
 
 **Example:**     
 
@@ -74,21 +75,11 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 
 <br>  
 
-### Source 3:  
-**Link:**    
+### Source 3: Science-Project Ideas That Will Wow Judges
+**Link:** https://www.winter.k12.wi.us/community/sciencefair/sciencefairideas.pdf
 
-**Description:**     
-
-**Example:**  
-
-***  
-
-<br>  
-
-### Source 4:  
-**Link:**    
-
-**Description:**     
+**Description:** Basic science fair ideas. No competition data. List of 200 ideas in the younger age range probably elementary or middle school. 
+- [x] Project idea    
 
 **Example:**  
 
@@ -96,21 +87,10 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 
 <br>  
 
-### Source 5:  
-**Link:**    
+### Source 4: All Science Fair Projects
+**Link:** http://www.all-science-fair-projects.com/category0.html
 
-**Description:**     
-
-**Example:**  
-
-***  
-
-<br>  
-
-### Source 6:  
-**Link:**    
-
-**Description:**     
+**Description:** Hundreds of tried-and-true science fair projects sorted by category and topic. Also has the relative difficulty of each project organized by the school level. Personal links for each project with a detailed description of the experiment process including notes such as hypothesis and results.     
 
 **Example:**  
 
@@ -118,10 +98,42 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 
 <br>  
 
-### Source 7:  
-**Link:**    
+### Source 5: Science Bob
+**Link:** https://sciencebob.com/category/science-fair-ideas/   
 
-**Description:**     
+**Description:** About 40 science ideas. Not much description for these examples, just the idea.    
+
+**Example:**  
+
+***  
+
+<br>  
+
+### Source 6: Science Fair Extravaganza 
+**Link:** http://sciencefair.math.iit.edu/projects/   
+
+**Description:** About 40 or so science fair projects. Broken up into difficulty level easy, medium, and challenging. Each idea has tons of information on the experiment: objective, concept, hypothesis, procedure, analysis, and conclusion.
+- [x] Difficulty Level
+- [x] Concept/category
+- [x] Project idea title
+
+**Example:**  
+
+***  
+
+<br>  
+
+### Source 7: Science Fair Project
+**Link:** http://www.projects.juliantrubin.com/science_fair_project/highschool/12th_grade/12th_grade_chemistry.html   
+
+**Description:** Website with heaps of organized projects. They are divided by grade, home, advanced, and award-winning. Each project has a details link that provides information like title, category, grade level, award, year, affiliation, description, and yet another link to the actual tested project. 
+- [x] Project title
+- [x] Category
+- [x] Grade level
+- [x] Award won
+- [x] Year conducted
+- [x] Description
+- [x] All other project details
 
 **Example:**  
 
