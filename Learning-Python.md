@@ -50,6 +50,12 @@ TASK: Apply what you learned in Step 3 to specific problems within the NLP domai
 
 ***  
 ***  
+### Coding Environment
+PyCharm: We decied on PyCharm because it's awesome. The shortcuts and hints are incredibly helpful. The shortcuts are intuitive and they auto-fill with minial details such as parentheses, single and double quotes, and common commands which makes the coding process more fluid. As we all know, errors and warnings can be the bane of a programmers existence, but with these simple hints that provide a quick click fix with silly or basic mistakes. Another convenient addition to the PyCharm interface is the easy access to a python terminal. Small easy chunks of code can be instantaniously typed into the terminal, tested for the file. On top of the functionality it has a clean and clear display that makes it easy to look at and differentiate the different commands. Some environments over complicate the colors, text, and leveling of the code which makes the entire process more problematic and less pleasant. 
 
+<br>
+
+***
+***
 ## Resources 
 - 🐍[Here](https://static.realpython.com/python-cheat-sheet.pdf?__s=spkfg5559c9wdkhcifhw) is a great cheat sheet for Python 3 from [Real Python](https://realpython.com/python-cheat-sheet/).   
