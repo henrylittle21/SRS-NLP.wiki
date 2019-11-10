@@ -29,7 +29,7 @@ arXiv preprint arXiv:1805.04623. 2018 May 12.
 ```
 
 ### 4. A Review on Deep Learning for Recommender Systems: Challenges and Remedies
-**Link:** [Access PDF](https://link.springer.com/content/pdf/10.1007%2Fs10462-018-9654-y.pdf)
+**Link:** [Access PDF](https://github.com/henrylittle21/SRS-NLP/files/3829028/Batmaz2019_Article_AReviewOnDeepLearningForRecomm.pdf)
 
 ```
 Batmaz Z, Yurekli A, Bilge A, Kaleli C.
