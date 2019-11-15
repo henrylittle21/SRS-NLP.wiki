@@ -75,7 +75,7 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 
 <br>  
 
-### Source 3: Science-Project Ideas That Will Wow Judges
+### Source 3: 200 Science-Project Ideas That Will Wow Judges
 **Link:** https://www.winter.k12.wi.us/community/sciencefair/sciencefairideas.pdf
 
 **Description:** Basic science fair ideas. No competition data. List of 200 ideas in the younger age range probably elementary or middle school. 
@@ -98,7 +98,7 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 
 <br>  
 
-### Source 5: Science Bob
+### Source 5: Sciencebob
 **Link:** https://sciencebob.com/category/science-fair-ideas/   
 
 **Description:** About 40 science ideas. Not much description for these examples, just the idea.    
