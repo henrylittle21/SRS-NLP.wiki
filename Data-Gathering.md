@@ -138,27 +138,3 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 **Example:**  
 
 ***  
-
-<br>  
-
-### Source 8:  
-**Link:**    
-
-**Description:**     
-
-**Example:**  
-
-***  
-
-<br>  
-
-### Source 9:  
-**Link:**    
-
-**Description:**     
-
-**Example:**  
-
-***  
-
-<br>  
