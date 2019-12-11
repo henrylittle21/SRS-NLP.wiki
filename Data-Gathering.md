@@ -138,3 +138,39 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 **Example:**  
 
 ***  
+
+<br>
+
+### Source 8: Science Buddies
+**Link:** 
+https://www.sciencebuddies.org/
+
+**Description:**  Over 1,200 science fair projects organized and sorted with a number of the criteria we are looking for. Wide range of studies and topics advertised as having a project for everyone.
+Browse by subject or grade level to find your winning science project. With over 1,200 science projects in 32 different areas of science from astronomy to zoology, we’ve got something for everyone!
+- [x] Grade level
+- [x] Title
+- [x] Category/Subject
+- [x] Difficulty level
+- [x] Description
+- [x] Procedure
+
+**Example:**  
+
+***  
+
+<br>
+
+### Source 9: ISEF Science Fair Projects Database
+**Link:** 
+https://abstracts.societyforscience.org/
+
+**Description:**  This is probably our most interesting example. Here ISEF has stored all projects that have been attempted. If we set the search parameters for generic then we will be able to receive a lot of data from it. The database is very organized and uses a simple recall system, but it is able to provide detail on a large number of projects. 
+- [x] Category
+- [x] Year
+- [x] Title
+- [x] Award/Placement
+
+
+**Example:**  
+
+***  
