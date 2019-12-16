@@ -8,6 +8,7 @@ This page describes the data we used for our project as well as documents the st
 
 ## Overview  
 * [Data Collection](#data-collection)  
+  - [Organization Contact](#organization-contact)  
 * [Data Sources](#data-sources)  
 
 ***  
@@ -34,6 +35,12 @@ We will use a mixed-methods approach to data collection that includes manual dat
 
 **How we are Storing the Data we Collect?**  
 Data will be collected and stored in a Google Sheet. This [data spreadsheet](https://docs.google.com/spreadsheets/d/1Qh5KrIU88KgZJlD5OZ1mGgazQdSgSmTuvRTVu2M-NUw/edit?usp=sharing) has been started and will be updated throughout the project.
+
+<br>
+
+### Organization Contact  
+ADD DETAILS HERE...
+
 
 ***  
 ***  
