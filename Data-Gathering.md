@@ -39,7 +39,11 @@ Data will be collected and stored in a Google Sheet. This [data spreadsheet](htt
 <br>
 
 ### Organization Contact  
-ADD DETAILS HERE...
+Before manually or automatically extracting data from each [data source](https://github.com/henrylittle21/SRS-NLP/wiki/Data-Gathering/#data-sources), we reached out to each data source owner to see if they were willing to provide their data. The table below documents our efforts to reach out to each organization. A draft of the email sent to each organization can be found [here](https://docs.google.com/document/d/1pqhZbRJ85yh83WHYj-T-yIcmAuTYVNZBV0S2D1hp2Fk/edit?ts=5dc88503). 
+
+Organization | Date Email Sent | Organization Response Date | Outcome   
+:--: | :--: | :--: | :--:  
+ORG 1 | 12/15/2019 | -- | --  
 
 
 ***  
