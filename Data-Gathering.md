@@ -17,7 +17,7 @@ This page describes the data we used for our project as well as documents the st
 
 ## Data Collection  
 **What Kind of Data are we Collecting?**  
-Our data will be gathered programmatically and manually. Using the open internet as our source, we gathered as much science fair information as we could. We categorized our data utilizing a number of features, which are shown in the table below, along with with two fictitious examples (example 1 from [here](https://www.education.com/science-fair/article/temperature-concentration-ph/); example 2 from [here](https://www.education.com/science-fair/article/force-and-the-fulcrum/)):  
+Our data will be gathered programmatically and manually. Using the open internet as our source, we gathered as much science fair information as we could. We categorized our data utilizing a number of features, which are shown in the table below, along with two fictitious examples (example 1 from [here](https://www.education.com/science-fair/article/temperature-concentration-ph/); example 2 from [here](https://www.education.com/science-fair/article/force-and-the-fulcrum/)):  
 
 School | Year | Grade Level | Competition | Placing | Category | Project Title | Project Description
 :-:|:-:|:-:|:-:|:-:|:-:|:-:|--
@@ -43,7 +43,12 @@ Before manually or automatically extracting data from each [data source](https:/
 
 Organization | Date Email Sent | Organization Response Date | Outcome   
 :--: | :--: | :--: | :--:  
-ORG 1 | 12/15/2019 | -- | --  
+Education.com | 12/15/2019 | -- | --  
+Science Buddies | 12/15/2019 | 12/19/2019 | Probably a no?
+Though Co | 12/15/2019 | -- | --  
+Science Fair Extravaganza | 12/15/2019 | -- | --  
+Julian Rubin | 12/15/2019 | -- | --  
+ISEF | 12/15/2019 | -- | --  
 
 
 ***  
