@@ -36,3 +36,25 @@ Batmaz Z, Yurekli A, Bilge A, Kaleli C.
 A Review on Deep Learning for Recommender Systems: Challenges and Remedies.
 Artificial Intelligence Review. 2019 Jun 1;52(1):1-37.
 ```
+### 5. XLNet: Generalized Autoregressive Pretraining for Language Understanding
+**Link:** [Access PDF](https://arxiv.org/pdf/1906.08237.pdf)
+```
+Zhilin Y, Zihang D, Yiming Y, Jamie C, Ruslan S, Quoc V.
+XLNet: Generalized Autoregressive Pretraining for Language Understanding
+```
+
+### 6. Improving Language Understanding by Generative Pre-Training
+**Link:** [Access PDF]
+(https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf)
+```
+Alec R, Karthik N, Tim S, Ilya S.
+Improving Language Understanding by Generative Pre-Training
+```
+
+###7. Language Models are Unsupervised Multitask Learners
+**Link:** [Access PDF]
+(https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
+```
+Alec R, Jeffrey W, Rewon C, David L, Dario A, Ilya S.
+Language Models are Unsupervised Multitask Learners
+```
