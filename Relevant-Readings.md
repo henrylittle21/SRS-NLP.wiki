@@ -29,7 +29,7 @@ arXiv preprint arXiv:1805.04623. 2018 May 12.
 ```
 
 ### 4. A Review on Deep Learning for Recommender Systems: Challenges and Remedies
-**Link:** [Access PDF](https://github.com/henrylittle21/SRS-NLP/files/3829028/Batmaz2019_Article_AReviewOnDeepLearningForRecomm.pdf)
+**Link:** [Access PDF] (https://github.com/henrylittle21/SRS-NLP/files/3829028/Batmaz2019_Article_AReviewOnDeepLearningForRecomm.pdf)
 
 ```
 Batmaz Z, Yurekli A, Bilge A, Kaleli C.
@@ -51,7 +51,7 @@ Alec R, Karthik N, Tim S, Ilya S.
 Improving Language Understanding by Generative Pre-Training
 ```
 
-###7. Language Models are Unsupervised Multitask Learners
+### 7. Language Models are Unsupervised Multitask Learners
 **Link:** [Access PDF]
 (https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)
 ```
